@@ -224,7 +224,7 @@ To enable them, set `:metrics-level` to `"SUMMARY"` or `"DETAILED"` when startin
 
 ## license
 
-Copyright © 2023 tolitius
+Copyright © 2026 tolitius
 
 Distributed under the Eclipse Public License either version 1.0 or (at
 your option) any later version.
